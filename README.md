@@ -18,9 +18,11 @@ Click the button below, or manually add this repo url to Morphe Manager: https:/
 ## 🩹 Patches list
 
 <!-- PATCHES_START -->
+> **[v1.0.0-dev.1](https://github.com/W0nderh0y/morphe-patches/releases/tag/v1.0.0-dev.1)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**2 patches** across **1 app**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
-#### A list of patches will automatically be shown here after the first release is created.
-
+| # | App | Patches | Version | Package |
+|---|---|---|---|---|
+| 1 | [**Flicker Meter**](PATCHES.md#flicker-meter-comcontechityflicker_meter) | 2 | `3.6.0` | [`com.contechity.flicker_meter`](https://play.google.com/store/apps/details?id=com.contechity.flicker_meter) |
 <!-- PATCHES_END -->
 
 ## 🛠️ Building locally
